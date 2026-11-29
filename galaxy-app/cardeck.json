@@ -1,8 +1,8 @@
 {
-  "version": 26112914,
+  "version": 26112915,
   "apk": "cardeck-latest.apk",
   "size": 2977437,
-  "sha256": "fa29c5890ab97fbfc80fe3b6fc8b33765fd638aa74143418cbfb78bb1733a9dd",
+  "sha256": "17dce95baddf71b3874f9dcf8123e1d696b7e72489746f56376f1cbe8820d507",
   "note": "Qs-RADIO 整页内置 APK，不再连 192.168；原生播放/音量",
-  "date": "2026-11-29 09:00:17"
+  "date": "2026-11-29 09:03:16"
 }
