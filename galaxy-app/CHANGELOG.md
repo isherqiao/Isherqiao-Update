@@ -3,7 +3,7 @@
 QS 车载中心（`cn.qsis.cardeck`）· 吉利星舰 7EV 横屏网页容器
 版本号规则：`YYMMDD` + 当日序号，与 `app/AndroidManifest.xml` 的 versionCode/versionName 一致。
 
-## v26112914（2026-11-29）
+## v26112915（2026-11-29）
 
 - Qs-RADIO 不再用 iframe 连 `192.168.1.103:1113`，整页和电台数据直接打进 APK，离线也能打开界面。
 - 电台播放改走车机原生播放器，绕开 WebView 跨域；音量旋钮接原生音量。
