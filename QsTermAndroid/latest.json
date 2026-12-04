@@ -1,0 +1,20 @@
+{
+    "name":  "QsTermAndroid",
+    "title":  "QsTerm · SSH/SFTP 客户端（安卓）",
+    "ico":  "QT",
+    "tone":  "#38b48b",
+    "platform":  "Android 客户端 · 在线升级源",
+    "desc":  "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
+    "versionCode":  222,
+    "versionName":  "2.1.12",
+    "url":  "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-222.apk",
+    "urls":  [
+                 "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-222.apk",
+                 "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-222.apk"
+             ],
+    "sha256":  "60afa95b4040999dee855da2f9315dc55245dae0c5973f9c66ab12b413847053",
+    "size":  9554912,
+    "minSdk":  26,
+    "published":  "2026-12-04 16:45:00",
+    "file":  "qsTermAndroid-222.apk"
+}
