@@ -5,16 +5,16 @@
     "tone":  "#38b48b",
     "platform":  "Android 客户端 · 在线升级源",
     "desc":  "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
-    "versionCode":  222,
-    "versionName":  "2.1.12",
-    "url":  "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-222.apk",
+    "versionCode":  223,
+    "versionName":  "2.1.13",
+    "url":  "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-223.apk",
     "urls":  [
-                 "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-222.apk",
-                 "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-222.apk"
+                 "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-223.apk",
+                 "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-223.apk"
              ],
-    "sha256":  "60afa95b4040999dee855da2f9315dc55245dae0c5973f9c66ab12b413847053",
-    "size":  9554912,
+    "sha256":  "71bc98217845be424b6afb84064fad7d8a54cc246f796a8559431d8969af9817",
+    "size":  9743427,
     "minSdk":  26,
-    "published":  "2026-12-04 16:45:00",
-    "file":  "qsTermAndroid-222.apk"
+    "published":  "2026-12-04 17:10:00",
+    "file":  "qsTermAndroid-223.apk"
 }
