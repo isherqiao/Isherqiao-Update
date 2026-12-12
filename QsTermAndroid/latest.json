@@ -1,21 +1,21 @@
 {
-    "name":  "QsTermAndroid",
-    "title":  "QsTerm 路 SSH/SFTP 瀹㈡埛绔紙瀹夊崜锛?,
-    "ico":  "QT",
-    "tone":  "#38b48b",
-    "platform":  "Android 瀹㈡埛绔?路 鍦ㄧ嚎鍗囩骇婧?,
-    "desc":  "SSH 缁堢 + SFTP/FTP/FTPS 鏂囦欢浼犺緭锛屽畨鍗撶増鍗囩骇娓呭崟銆?,
-    "versionCode":  224,
-    "versionName":  "2.1.14",
-    "url":  "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-224.apk",
-    "urls":  [
-                 "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-224.apk",
-                 "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-224.apk"
-             ],
-    "sha256":  "ae21ba02d5a91987df90b1f74bdaf513414a6471b96cdedf60200be05a8a818b",
-    "size":  9743427,
-    "minSdk":  26,
-    "notes":  "淇缁堢鐩綍鍚?鏂囦欢鍚嶄寒鑹蹭笌娣辫儗鏅硦鍦ㄤ竴璧风殑瀵规瘮搴﹂棶棰橈紙浜摑/浜豢/浜潚/浜传/浜粍璋冩繁锛屾媺寮€瀵规瘮锛夈€?,
-    "published":  "2026-12-12 15:11:31",
-    "file":  "qsTermAndroid-224.apk"
+    "name": "QsTermAndroid",
+    "title": "QsTerm SSH/SFTP 客户端（安卓）",
+    "ico": "QT",
+    "tone": "#38b48b",
+    "platform": "Android 客户端 在线升级源",
+    "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
+    "versionCode": 225,
+    "versionName": "2.1.15",
+    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-225.apk",
+    "urls": [
+        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-225.apk",
+        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-225.apk"
+    ],
+    "sha256": "7f7716c5d63e10d8f4c5492c00b33e92fff9340cba1e0703750f308b6b6cd2ab",
+    "size": 9743427,
+    "minSdk": 26,
+    "notes": "修复终端 ls 目录名/文件名与背景糊在一起的对比度问题：目录高亮底色压到贴近黑色，文字提亮拉开对比。",
+    "published": "2026-12-12 15:45:00",
+    "file": "qsTermAndroid-225.apk"
 }
