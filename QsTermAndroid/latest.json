@@ -5,17 +5,17 @@
     "tone": "#38b48b",
     "platform": "Android 客户端 在线升级源",
     "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
-    "versionCode": 225,
-    "versionName": "2.1.15",
-    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-225.apk",
+    "versionCode": 226,
+    "versionName": "2.1.16",
+    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-226.apk",
     "urls": [
-        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-225.apk",
-        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-225.apk"
+        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-226.apk",
+        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-226.apk"
     ],
-    "sha256": "7f7716c5d63e10d8f4c5492c00b33e92fff9340cba1e0703750f308b6b6cd2ab",
+    "sha256": "a2716dd48b30d0e62cacef6312e61947e8a44a71ed5360bc28f64b31d47b5201",
     "size": 9743427,
     "minSdk": 26,
-    "notes": "修复终端 ls 目录名/文件名与背景糊在一起的对比度问题：目录高亮底色压到贴近黑色，文字提亮拉开对比。",
-    "published": "2026-12-12 15:45:00",
-    "file": "qsTermAndroid-225.apk"
+    "notes": "修复 ls 目录名亮绿/亮蓝背景块：把 ANSI 背景色压暗贴近黑色，目录前景文字提亮，消除色块糊字。",
+    "published": "2026-12-12 22:10:00",
+    "file": "qsTermAndroid-226.apk"
 }
