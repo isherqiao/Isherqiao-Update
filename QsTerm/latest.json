@@ -1,0 +1,15 @@
+{
+    "name": "QsTerm",
+    "title": "QsTerm SSH/SFTP",
+    "ico": "QT",
+    "tone": "#4a9eff",
+    "desc": "Windows 端 SSH / SFTP 客户端（WPF + WebView2），支持 PPK 密钥。",
+    "order": 5,
+    "version": "2.1.9",
+    "platform": "win-x64",
+    "file": "QsTerm-2.1.9-win-x64.zip",
+    "size": 4007734,
+    "sha256": "97fdb9f5237f765a135d779559c6c1ba10bb71957271aa16d5353cc5c976f025",
+    "publishedAt": "2026-12-13 01:05:00",
+    "notes": "2.1.9：目录名恢复可读蓝色，背景保持贴近黑底，修复暗底暗字。"
+}

@@ -3,19 +3,19 @@
     "title": "QsTerm SSH/SFTP 客户端（安卓）",
     "ico": "QT",
     "tone": "#38b48b",
-    "platform": "Android 客户端 在线升级源",
+    "platform": "Android 客户端 · 在线升级清单",
     "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
-    "versionCode": 227,
-    "versionName": "2.1.17",
-    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-227.apk",
+    "versionCode": 228,
+    "versionName": "2.1.18",
+    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-228.apk",
     "urls": [
-        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-227.apk",
-        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-227.apk"
+        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-228.apk",
+        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-228.apk"
     ],
-    "sha256": "e514b6d29dcf5588f3171547a10dcdb9d191875961c1a33863ca6b4d88afc564",
+    "sha256": "73495b8d7d34a7e0d9f693919a0ac915be688fd573f3e5ad1b6ef13539cb3275",
     "size": 9743427,
     "minSdk": 26,
-    "notes": "修正目录配色：去掉 ANSI 彩色背景块（与终端黑底一致），目录/文件名用高对比亮色，避免暗底暗字糊成一团。",
-    "published": "2026-12-12 23:55:00",
-    "file": "qsTermAndroid-227.apk"
+    "notes": "2.1.18：修复目录名隐没——目录前景恢复为可读蓝色（ANSI 34），背景保持贴近黑底，普通条目不再暗底暗字。",
+    "published": "2026-12-13 01:05:00",
+    "file": "qsTermAndroid-228.apk"
 }
