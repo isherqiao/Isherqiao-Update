@@ -5,11 +5,11 @@
     "tone": "#4a9eff",
     "desc": "Windows 端 SSH / SFTP 客户端（WPF + WebView2），支持 PPK 密钥。",
     "order": 5,
-    "version": "2.1.9",
+    "version": "2.1.10",
     "platform": "win-x64",
-    "file": "QsTerm-2.1.9-win-x64.zip",
-    "size": 4007734,
-    "sha256": "97fdb9f5237f765a135d779559c6c1ba10bb71957271aa16d5353cc5c976f025",
-    "publishedAt": "2026-12-13 01:05:00",
-    "notes": "2.1.9：目录名恢复可读蓝色，背景保持贴近黑底，修复暗底暗字。"
+    "file": "QsTerm-2.1.10-win-x64.zip",
+    "size": 4008866,
+    "sha256": "50c9ee64e1455aa026e4afb7be34417053a8866fd21ac491d0fe06203b648c11",
+    "publishedAt": "2026-12-13 01:40:00",
+    "notes": "2.1.10：剥离 ANSI 背景色，去掉彩色底色块，目录/文件名只保留前景高对比色。"
 }
