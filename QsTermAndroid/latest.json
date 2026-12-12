@@ -5,17 +5,17 @@
     "tone": "#38b48b",
     "platform": "Android 客户端 在线升级源",
     "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
-    "versionCode": 226,
-    "versionName": "2.1.16",
-    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-226.apk",
+    "versionCode": 227,
+    "versionName": "2.1.17",
+    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-227.apk",
     "urls": [
-        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-226.apk",
-        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-226.apk"
+        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-227.apk",
+        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-227.apk"
     ],
-    "sha256": "a2716dd48b30d0e62cacef6312e61947e8a44a71ed5360bc28f64b31d47b5201",
+    "sha256": "e514b6d29dcf5588f3171547a10dcdb9d191875961c1a33863ca6b4d88afc564",
     "size": 9743427,
     "minSdk": 26,
-    "notes": "修复 ls 目录名亮绿/亮蓝背景块：把 ANSI 背景色压暗贴近黑色，目录前景文字提亮，消除色块糊字。",
-    "published": "2026-12-12 22:10:00",
-    "file": "qsTermAndroid-226.apk"
+    "notes": "修正目录配色：去掉 ANSI 彩色背景块（与终端黑底一致），目录/文件名用高对比亮色，避免暗底暗字糊成一团。",
+    "published": "2026-12-12 23:55:00",
+    "file": "qsTermAndroid-227.apk"
 }
