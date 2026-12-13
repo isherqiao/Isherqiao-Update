@@ -1,0 +1,16 @@
+title=QS Browser
+platform=Android arm64 · 多 UA 伪装浏览器
+ico=QB
+tone=#38b48b
+order=20
+tag=正式版
+desc=安卓端多 UA 伪装浏览器：扫码批量开小窗、宏录制、版本红点提示，可自定义 Slogan。
+file=QS-Browser-1.5.4-arm64.apk
+size=328149
+sha256=90ab7b9960ecca54e7ebcbe359e59e7a915814c2bafff57ec13bc468fd4a8d94
+published=2026-12-13 21:40
+versionCode=20
+versionName=1.5.4
+minVersionCode=1
+url=https://update.qsis.cn/qsbrowser/QS-Browser-1.5.4-arm64.apk
+notes=1.5.4 支持 window.open / target=_blank 新窗口（自动开新标签，标签满则当前页打开）；补齐 intent:/tel:/微信 等外部协议；电视端输入框改原生输入框，不再卡死
