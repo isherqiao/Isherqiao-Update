@@ -4,18 +4,18 @@
     "ico": "QT",
     "tone": "#38b48b",
     "platform": "Android 客户端 · 在线升级清单",
-    "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输，安卓版升级清单。",
-    "versionCode": 229,
-    "versionName": "2.1.19",
-    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-229.apk",
+    "desc": "SSH 终端 + SFTP/FTP/FTPS 文件传输 + VNC/RDP 远程桌面，安卓版升级清单。",
+    "versionCode": 230,
+    "versionName": "2.1.20",
+    "url": "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-230.apk",
     "urls": [
-        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-229.apk",
-        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-229.apk"
+        "https://u.qsis.cn/QsTermAndroid/qsTermAndroid-230.apk",
+        "https://raw.githubusercontent.com/isherqiao/Isherqiao-Update/main/QsTermAndroid/qsTermAndroid-230.apk"
     ],
-    "sha256": "4bb10ace9c14230b7bf5ef2577a714f333a41101504e0ef857d48c26cbf75ebe",
-    "size": 9743427,
+    "sha256": "52acd7a2a0e915f70850b0acacb8bbfb14aa361a1d556d6a26fea5da4051839f",
+    "size": 12324300,
     "minSdk": 26,
-    "notes": "2.1.19：在输出数据流里剥离 ANSI 背景色（SGR 40-47/100-107），去掉 ls 的彩色底色块，目录/文件名只保留前景高对比色。",
-    "published": "2026-12-13 01:40:00",
-    "file": "qsTermAndroid-229.apk"
+    "notes": "2.1.20：新增远程桌面——VNC（Linux X：x11vnc/tigervnc/群晖，RFB 3.8 自研客户端）与 RDP（Windows Mstsc / xrdp，IronRDP 内核，支持 NLA/CredSSP）。新建主机协议里选 VNC 或 RDP，端口自动切 5900/3389；画布支持触摸点击、长按右键、双指缩放、软键盘、Ctrl+Alt+Del、剪贴板粘贴。",
+    "published": "2026-12-20 12:40:00",
+    "file": "qsTermAndroid-230.apk"
 }
